@@ -1,0 +1,21 @@
+=== Personal Introduction ===
+
+Name: Kota Aasrita (GitHub: @Aasritha6)
+Background: 3rd year B tech Student from IIIT SriCity. Intrested in AI/ML and open source
+Design Interests: UI/UX design ,generative UI, human-AI interaction
+Inspirations & Styles:  Intent-driven, zero-prompt AI design — inspired by Dieter Rams, Humane, and spatial computing that replaces static chatboxes with fluid, context-aware surfaces.
+
+
+=== Product Discovery ===
+
+1. The What — Your Object
+An ambient AI workspace that generates temporary, single-purpose micro-interfaces on the fly based on what you are currently doing—and dissolves them once the task is done.
+
+2. The Why — Its Purpose
+Current AI tools trap users inside endless linear chat threads and rigid prompts, forcing people to manually copy-paste outputs back into spreadsheets, docs, or apps. Software shouldn't require you to explain what UI you need; it should assemble the exact controls for the moment.
+
+3. The Who — Its Audience
+Builders, researchers, and knowledge workers who constantly switch contexts and want AI that works like a silent, shape-shifting workbench rather than another noisy chatbot tab.
+
+4. The Wow — Its USP
+Ephemeral Generative UI: highlight messy notes and an interactive timeline slider materializes; drag in two API docs and a live side-by-side schema mapper appears; finish the task and the interface vanishes, leaving only clean output.
